@@ -1,0 +1,167 @@
+<!-- <!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менин сайтым</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #0070f3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Салам! Бул менин веб-сайтым</h1>
+    <p>Сайт ийгиликтүү ишке кирди.</p>
+</body>
+</html> -->
+
+
+
+<!-- <div class="container">
+    <h1>Салам! Бул менин веб-сайтым</h1>
+    <p>Сайт ийгиликтүү ишке кирди. Төмөндө менин сүрөтүм, видеом жана маалыматым бар:</p>
+
+    Текст кошуу -->
+    <!-- <h2>Мен жөнүндө</h2>
+    <p>Мен веб-программалоону үйрөнүп жатам жана бул менин биринчи портфолио сайтым!</p>
+
+    Сүрөт кошуу (Сүрөттүн интернеттеги шилтемеси) -->
+    <!-- <h2>Менин сүрөтүм</h2>
+    <img src="https://picsum.photos/600/300" alt="Үлгү сүрөт">
+
+    Видео кошуу (Үлгү видео шилтемеси) -->
+    <!-- <h2>Видеоролик</h2>
+    <video controls width="100%">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Браузериңиз видеону колдобойт.
+    </video>
+</div> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jibek | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Jibek<span>.</span></h2>
+
+        <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <p class="small-text">WELCOME TO MY WEBSITE</p>
+
+        <h1>Hello, I'm <span>Jibek</span></h1>
+
+        <p>
+            I'm a beginner web developer learning HTML, CSS and JavaScript.
+            I love creating beautiful and modern websites.
+        </p>
+
+        <div class="buttons">
+            <a href="about.html" class="btn">About Me</a>
+            <button class="btn second" onclick="showMessage()">
+                Say Hello
+            </button>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <div class="circle">💻</div>
+        <h2>Web Developer</h2>
+        <p>HTML • CSS • JavaScript</p>
+    </div>
+
+</section>
+
+<section id="projects" class="projects">
+
+    <h2>My Projects</h2>
+    <p class="section-text">
+        Here are some projects I have created while learning programming.
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <div class="icon">🐍</div>
+            <h3>Python Project</h3>
+            <p>
+                A simple project created using Python.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <div class="icon">🌐</div>
+            <h3>Web Design</h3>
+            <p>
+                A modern website created with HTML and CSS.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <div class="icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>
+                Interactive functions using JavaScript.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <input type="email" id="email" placeholder="Your email" required>
+
+        <textarea id="message" placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Jibek. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
